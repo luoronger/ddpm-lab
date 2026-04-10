@@ -1,0 +1,29 @@
+一个简单的ddpm代码库
+
+运行core.py可以训练模型
+运行img2img.py可以运行图生图demo
+运行sample.py可以随机采样生成gif
+
+更换ddpm使用模型调整net为model目录下的其他模型即可
+
+```
+.
+├── core.py   #ddpm核心代码
+├── data.py   
+├── img2img.py #加噪重绘示例
+├── sample.py  #随机采样生成gif
+├── input
+│   └── input.png #用于img2img的图片
+├── model
+│   ├── cnn.py
+│   ├── attentionUnet.py
+│   ├── mlp.py
+│   ├── resnet.py
+│   ├── unet.py
+│   └── utils.py
+├── README
+└── visualize
+    ├── fig.py
+    └── gif.py
+```
+
